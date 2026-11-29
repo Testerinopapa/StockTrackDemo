@@ -2,7 +2,7 @@
 
 **Objective:** Deliver a lightweight, browser-based inventory management application for small businesses to manage products, monitor stock, import and export records, and recover inventory data.
 
-**Release baseline:** 29 November 2026. Phases 1–3 reflect the existing implementation at commit 092eca06b68d98f06942b2aaaabdc3eba5227032. Phase 4 and release checks are proposed additions, not previously approved requirements.
+**Release baseline:** 29 November 2026. Phases 1–3 reflect the existing implementation at commit 092eca06b68d98f06942b2aaaabdc3eba5227032. Phase 4 is now implemented at source level; release checks remain outstanding.
 
 **Architecture:** React, TypeScript and Vite. Browser local storage; no server, account, paid API or database required. Inventory is specific to the browser, with JSON backup for recovery.
 
@@ -31,12 +31,12 @@
 - [x] Validate and restore JSON backups with confirmation before replacement.
 - [x] Adjust stock by a configurable number of units.
 
-## Phase 4 — Product organization and financial overview (proposed)
+## Phase 4 — Product organization and financial overview
 
-- [ ] Add product categories and category-based filtering.
-- [ ] Add supplier records and associate products with suppliers.
-- [ ] Add validated purchase and selling prices, with a consistent currency.
-- [ ] Display inventory cost valuation and potential sales value using current quantities and prices.
+- [x] Add product categories and category-based filtering.
+- [x] Add supplier records and associate products with suppliers.
+- [x] Add validated purchase and selling prices, with a consistent currency.
+- [x] Display inventory cost valuation and potential sales value using current quantities and prices.
 
 ## Quality assurance and release
 
