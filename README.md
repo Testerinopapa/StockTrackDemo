@@ -26,3 +26,6 @@ Download the CSV template, fill in Name, SKU, Quantity and Minimum stock, then s
 
 ## Phase 4: organization and valuation
 Assign a category and optional supplier to products. Create, edit or delete supplier records (deletion unassigns products). Prices are optional, non-negative USD values stored as integer cents. Inventory cost and potential sales value show totals for priced stock, with missing-price counts; potential sales value is not realized revenue. CSV supports optional category, supplier name and USD price columns. Older CSV files preserve existing optional metadata. JSON backups preserve supplier contacts, product prices and history.
+
+## Phase 5: browser release checks
+Added Chromium end-to-end tests covering inventory CRUD, validation, search and filtering, stock history, persistence, suppliers, valuation, filtered CSV, import and backup restoration. A 360 px viewport test checks page overflow and keyboard focus. Edit actions have unique accessible names; scrollable tables are keyboard focusable; errors appear in a persistent live region. Run `npm run build`, `npx playwright install chromium` and `npm run test:e2e`. These automated checks do not constitute a full accessibility audit or a live deployment.
